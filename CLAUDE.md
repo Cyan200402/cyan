@@ -85,7 +85,7 @@ Icons/LQIP data are generated into `src/constants/` and committed. Regenerate wi
 
 ## Deployment
 
-- Static output to `dist/`, deployed to **Cloudflare Pages** (project `cyan-7g4`; site_url in `siteConfig.ts`).
+- Static output to `dist/`, deployed to **Cloudflare Pages** (project `cyan200402`; site_url in `siteConfig.ts`).
 - `astro.config.mjs` enables the Cloudflare adapter **only when the `CF_WORKERS` env var is set**; otherwise it remains pure static. Do not set `CF_WORKERS` unless SSR is intended.
 - Deploy via Cloudflare Pages Git integration: build command `pnpm build` (full pipeline, not `astro build`), output directory `dist`, env `NODE_VERSION=22`.
 - Keep credentials/host-specific files out of this public snapshot; use platform environment variables instead.
